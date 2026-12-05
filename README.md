@@ -1,33 +1,38 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="naura-lab — Python Systems & Agentic Automation" width="100%" />
+  <img src="./assets/header.svg" alt="naura-lab — Python Backend, AI Workflows & n8n Engineering" width="100%" />
 </p>
 
-Independent software engineering lab focused on **typed Python systems**, **deterministic AI agent workflows**, and **resilient automation pipelines**. Every component is designed around explicit contracts, bounded failure modes, and offline-verifiable test suites.
+Software engineering lab building reliable automation systems, async Python services, and deterministic AI workflows with strict operational boundaries and offline test verification.
 
 ---
 
 ### Core Focus
 
 ```text
-[ Python Engineering ]      Async I/O (asyncio, httpx), strict data modeling, modular CLI & service design
-[ AI Agentic Workflows ]    Bounded tool-calling loops, provider-agnostic adapters, stateful chat routing
-[ Automation Pipelines ]    Concurrent telemetry & endpoint probing, structured CSV/HTML/JSON reporting
-[ Security & Verification ] Secret-hygiene scanning, input sanitization, 100% offline pytest suites
+[ AI Agentic Workflows ]         Provider-agnostic LLM adapters, structured JSON routing, stateful Telegram bots
+[ Python Backend & Automation ]  Async I/O (asyncio, httpx, FastAPI), SQLite WAL persistence, standalone Windows .exe CLIs
+[ n8n Integrations ]             Idempotent webhook pipelines, HMAC-SHA256 signing sidecars, watch-only Web3 monitors
+[ Automated QA / Testing ]       100% offline deterministic pytest suites, MockTransport HTTP harnesses, secret guards
 ```
 
 ---
 
-### Public Reference Repositories
+### Flagship Repositories
 
 | Repository | Architecture & Scope | Stack |
 | :--- | :--- | :--- |
-| [**ai-agent-telegram-starter**](https://github.com/naura-lab/ai-agent-telegram-starter) | Modular async Telegram bot & tool-calling agent boilerplate with pluggable handlers, per-user rate limiting, bounded execution steps, and offline test coverage. | `Python 3.11+` `python-telegram-bot v21+` `httpx` `pytest` |
-| [**web-monitor-export-cli**](https://github.com/naura-lab/web-monitor-export-cli) | Concurrent HTTP/HTTPS endpoint probe CLI with retry/latency telemetry (`p50`/`p95`), CSV formula-safe export, and self-contained dark HTML reports. | `Python 3.11+` `asyncio` `httpx` `pytest` |
+| [**telegram-ai-ops-bot**](https://github.com/naura-lab/telegram-ai-ops-bot) | Async Telegram operations assistant with an OpenAI-compatible LLM client, sliding-window per-user rate limiter, SQLite WAL conversation/audit store, and admin-gated `/status` telemetry. | `Python 3.11+` `python-telegram-bot v21+` `httpx` `sqlite3` `pytest` |
+| [**n8n-ai-automation-kit**](https://github.com/naura-lab/n8n-ai-automation-kit) | Three importable n8n workflow templates (AI lead qualifier, Telegram support router, watch-only Polygon USDC/USDT monitor) paired with a FastAPI validation, SQLite deduplication, and HMAC webhook signing service. | `n8n` `FastAPI` `Pydantic v2` `SQLite` `pytest` |
+| [**pulse-web-monitor**](https://github.com/naura-lab/pulse-web-monitor) | Concurrent JSON and RSS/Atom feed monitor that diffs item hashes against local SQLite state, exports formula-safe CSV and dark HTML dashboard reports, and packages cleanly into a standalone Windows `.exe`. | `Python 3.11+` `asyncio` `httpx` `PyInstaller` `pytest` |
 
 ---
 
 ### Engineering Standards
 
-- **Deterministic Testing:** External HTTP APIs, LLM endpoints, and messaging transports are isolated behind narrow interfaces and verified offline using `httpx.MockTransport` and protocol fakes.
-- **Operational Safety:** Strict timeouts, bounded retry budgets, semaphore-controlled concurrency, and explicit exit codes on every CLI and background worker.
-- **Zero-Trust Configuration:** Secrets load exclusively from environment boundaries with startup validation, `.env` Git-index guards, and sanitized report outputs.
+- **Deterministic Verification:** External APIs, RPC nodes, and messaging layers are isolated behind narrow interfaces and tested offline with `httpx.MockTransport` and protocol fakes.
+- **Fault Isolation:** Explicit request timeouts, bounded retry backoff, idempotent deduplication keys, and non-custodial watch-only on-chain monitoring.
+- **Strict Secret Hygiene:** Credentials load exclusively from environment variables with `.env` Git-index scanning prior to every push.
+
+---
+
+<sub>Open for fixed-price automation, AI bot, and Python tooling projects — reach out via GitHub discussions/issues or your project brief link.</sub>
