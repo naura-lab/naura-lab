@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190" width="100%" height="190" role="img" aria-label="naura-lab — Systems, Agents, and Automation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="190" rx="10" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="920" height="190" rx="10" fill="url(#grid)"/>
+  <rect x="36" y="148" width="520" height="2" fill="url(#accent)"/>
+
+  <circle cx="44" cy="36" r="4.5" fill="#38bdf8"/>
+  <text x="58" y="40" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">NAURA-LAB // ENGINEERING</text>
+
+  <text x="36" y="88" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">Python Systems &amp; Agentic Automation</text>
+
+  <text x="36" y="120" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">async-python  ·  tool-use workflows  ·  concurrent pipelines  ·  deterministic testing</text>
+
+  <text x="36" y="172" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">status: deterministic-by-default | zero-network unit suites | strict secret hygiene</text>
+</svg>
